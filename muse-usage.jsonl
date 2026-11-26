@@ -1,1 +1,4 @@
-{"harness":"Muse","input_tokens":622095,"model":"muse-spark-1.3","output_tokens":4910,"session":"41b7e840-3bec-418e-af96-55a3df1217e5"}
+{"agent_id": "41b7e840-3bec-418e-af96-55a3df1217e5", "created_at": 1795673056, "input_tokens": 622095, "message_id": "28ce1784-109d-48bf-a661-3dde3e10ebd1", "model": "muse-spark-1.3", "output_tokens": 4910}
+{"agent_id": "36645f59-f743-45b5-b5dc-8491fb2668bc", "created_at": 1795672954, "input_tokens": 1262568, "message_id": "d0e8174d-6b08-481e-9e1f-592226e7c0b8", "model": "muse-spark-1.3", "output_tokens": 11513}
+{"agent_id": "36645f59-f743-45b5-b5dc-8491fb2668bc", "created_at": 1795673109, "input_tokens": 998104, "message_id": "bc43054c-eb4e-af80-aeeb-628a0d789009", "model": "muse-spark-1.3", "output_tokens": 2304}
+{"agent_id": "36645f59-f743-45b5-b5dc-8491fb2668bc", "created_at": 1795673179, "input_tokens": 594755, "message_id": "f3fc8d6d-5614-90f9-985b-77c8fc4d0507", "model": "muse-spark-1.3", "output_tokens": 1769}
